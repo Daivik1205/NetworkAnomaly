@@ -1,0 +1,9 @@
+# XAEGIS
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Generated artifacts
+/tmp/xaegis_*.log
